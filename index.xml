@@ -6,10 +6,25 @@
     <description>Recent content on Mike Perham</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Thu, 15 Oct 2026 07:57:53 -0700</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 09:00:00 -0700</lastBuildDate>
     
 	<atom:link href="https://www.mikeperham.com/index.xml" rel="self" type="application/rss+xml" />
     
+    
+    <item>
+      <title>2027 Gem Fellowship: Applications are Open!</title>
+      <link>https://www.mikeperham.com/2026/12/03/2027-gem-fellowship-applications-are-open/</link>
+      <pubDate>Thu, 03 Dec 2026 09:00:00 -0700</pubDate>
+      <author>Mike Perham</author>
+      <guid>https://www.mikeperham.com/2026/12/03/2027-gem-fellowship-applications-are-open/</guid>
+      <description>&lt;p&gt;Last year I founded the &lt;a href=&#34;https://gem.coop/fellowship/&#34;&gt;Gem Fellowship&lt;/a&gt; with $100,000 in funding.
+Myself and the gem.coop team judged applications from 40+ projects and funded eight with awards between $2500 and $20,000.
+This year I&amp;rsquo;m providing $100,000 again and it&amp;rsquo;s time to apply!&lt;/p&gt;
+&lt;p&gt;We encourage any Ruby OSS project to apply.
+Priority will be given to existing projects with a substantial userbase.
+Vibecoded projects will not be funded.&lt;/p&gt;
+&lt;p&gt;Read the FAQ for more answers to common questions: &lt;a href=&#34;https://gem.coop/fellowship/&#34;&gt;https://gem.coop/fellowship/&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     
     <item>
       <title>Coming soon: the 2027 Gem Fellowship</title>
@@ -92,7 +107,7 @@ Sidekiq 4.2 removed the Sinatra dependency (thanks @badosu!) and made the Web UI
 &lt;h2 id=&#34;status&#34;&gt;Status&lt;/h2&gt;
 &lt;p&gt;Sidekiq is used by thousands of Ruby applications around the world to scale job processing up to billions of jobs/day.
 Current Sidekiq Enterprise customers are reporting a grand total of 1,806,671,058,604 jobs processed, almost two trillion, with my largest customer executing up to 250,000 jobs/sec.
-Got a Ruby/Rails app and want to try out Sidekiq? See &lt;a href=&#34;#test-drive&#34;&gt;Test Drive&lt;/a&gt; to get started quickly.&lt;/p&gt;</description>
+Got a Ruby/Rails app and want to try out Sidekiq? See &lt;a href=&#34;https://www.mikeperham.com/2025/03/05/introducing-sidekiq-8.0/#test-drive&#34;&gt;Test Drive&lt;/a&gt; to get started quickly.&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -136,19 +151,6 @@ Merb and Sinatra provided valuable app framework options in the past, I believe 
 What happens if you have a job which processes a large amount of data serially, the infamous long-running job?
 In that case, deployments can lead to the job failing mid-way because the job will not gracefully allow the Sidekiq process to restart.
 To fix this, Sidekiq 7.3 just shipped with a major new feature: &lt;a href=&#34;https://github.com/sidekiq/sidekiq/wiki/Iteration&#34;&gt;&lt;strong&gt;Iterable Jobs&lt;/strong&gt;&lt;/a&gt;.&lt;/p&gt;</description>
-    </item>
-    
-    <item>
-      <title>Redis Licensing Changes and You</title>
-      <link>https://www.mikeperham.com/2024/04/22/redis-licensing-changes-and-you/</link>
-      <pubDate>Mon, 22 Apr 2024 08:53:20 -0700</pubDate>
-      <author>Mike Perham</author>
-      <guid>https://www.mikeperham.com/2024/04/22/redis-licensing-changes-and-you/</guid>
-      <description>&lt;p&gt;A few weeks ago, the owners of Redis changed its licensing from BSD to a more limited source available license.
-As far as I know this was done in order to prevent service providers from adding their own closed source, proprietary changes to their Redis service offerings.&lt;/p&gt;
-&lt;p&gt;In principle I like this change.&lt;/p&gt;
-&lt;p&gt;My &lt;a href=&#34;https://github.com/contribsys/faktory&#34;&gt;Faktory&lt;/a&gt; project uses the AGPL license for the same purpose: Faktory is open source and anyone who offers Faktory as a service &lt;strong&gt;with proprietary changes&lt;/strong&gt; should have to open source those changes too.
-I consider this a valuable quid pro quo: if you change my open source to make money, you must contribute some of that value back to the community in return.&lt;/p&gt;</description>
     </item>
     
   </channel>
